@@ -29,8 +29,8 @@ methods use regular epoch-level activity, SIB, or timestamp data.
 Use \code{acti_sleep_guider_requirements()} for a method-by-method summary.
 }
 \examples{
-\dontshow{if (rlang::is_installed("actimetrics")) withAutoprint(\{ # examplesIf}
-data <- actimetrics::acti_count_data
+\dontshow{if (rlang::is_installed("actidata")) withAutoprint(\{ # examplesIf}
+data <- actidata::acti_count_data
 data <- data[rep(seq_len(nrow(data)), length.out = 24 * 60), ]
 data$time <- data$time[1] + (seq_len(nrow(data)) - 1) * 60
 guider <- acti_sleep_guider(data, method = "L5")

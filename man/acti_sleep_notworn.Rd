@@ -24,8 +24,8 @@ cutoff used to identify them.
 Identify a low-activity window for no-night-wear protocols
 }
 \examples{
-\dontshow{if (rlang::is_installed("actimetrics")) withAutoprint(\{ # examplesIf}
-data <- actimetrics::acti_count_data
+\dontshow{if (rlang::is_installed("actidata")) withAutoprint(\{ # examplesIf}
+data <- actidata::acti_count_data
 data <- data[rep(seq_len(nrow(data)), length.out = 24 * 60), ]
 data$time <- data$time[1] + (seq_len(nrow(data)) - 1) * 60
 # `counts` is an epoch-level activity metric.

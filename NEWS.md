@@ -1,3 +1,11 @@
+# actisomni (development version)
+
+* Examples now use `acti_count_data` from the new dependency-free
+  actidata package instead of actimetrics, so actisomni no longer
+  suggests actimetrics. actimetrics re-exports actisomni's sleep
+  functions, so the old Suggests made the two packages depend on each
+  other.
+
 # actisomni 0.5.0
 
 * New `acti_rester()` and `py_acti_rester()` estimate sleep and sleep stages
