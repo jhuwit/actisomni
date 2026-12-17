@@ -22,11 +22,9 @@ that period's starting epoch and total activity.
 Identify a sleep window from the least-active five hours
 }
 \examples{
-\dontshow{if (rlang::is_installed("actimetrics")) withAutoprint(\{ # examplesIf}
 # Repeat the bundled minute-level count data to form a complete example day.
-data <- actimetrics::acti_count_data
+data <- actibase::acti_count_data
 data <- data[rep(seq_len(nrow(data)), length.out = 24 * 60), ]
 data$time <- data$time[1] + (seq_len(nrow(data)) - 1) * 60
 l5 <- acti_sleep_l5(data)
-\dontshow{\}) # examplesIf}
 }
