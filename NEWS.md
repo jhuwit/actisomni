@@ -1,4 +1,8 @@
-# actisomni (development version)
+# actisomni 0.6.0
+
+* Requires 'asleep' (>= 0.5.0), which refuses to run an `asleep` Python
+  module older than 0.5.1. Older modules filter data-frame input (what
+  `acti_asleep()` passes) differently from device files.
 
 * Examples now use `acti_count_data` from 'actibase' (>= 0.10.0) instead
   of 'actimetrics', so actisomni no longer suggests actimetrics.
