@@ -25,6 +25,6 @@ An `acti_sleep_guider` object.
 ## Examples
 
 ``` r
-data <- actimetrics::acti_count_data
+data <- actibase::acti_count_data
 fixed_window <- acti_sleep_setwindow(data, start_hour = 22, end_hour = 8)
 ```

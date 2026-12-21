@@ -26,7 +26,7 @@ window rather than imputing either boundary.
 ## Examples
 
 ``` r
-data <- actimetrics::acti_count_data
+data <- actibase::acti_count_data
 diary_window <- acti_sleep_diary(
   data, onset = data$time[5], wakeup = data$time[30]
 )
