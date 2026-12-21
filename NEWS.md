@@ -1,3 +1,14 @@
+# actisomni 0.6.0
+
+* Requires 'asleep' (>= 0.5.0), which refuses to run an `asleep` Python
+  module older than 0.5.1. Older modules filter data-frame input (what
+  `acti_asleep()` passes) differently from device files.
+
+* Examples now use `acti_count_data` from 'actibase' (>= 0.10.0) instead
+  of 'actimetrics', so actisomni no longer suggests actimetrics.
+  actimetrics re-exports actisomni's sleep functions, so the old Suggests
+  made the two packages depend on each other.
+
 # actisomni 0.5.0
 
 * New `acti_rester()` and `py_acti_rester()` estimate sleep and sleep stages
