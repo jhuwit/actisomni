@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/jhuwit/actisomni/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/jhuwit/actisomni/blob/v0.6.0/DESCRIPTION)
 
 Muschelli J (2026). *actisomni: Create Sleep Measures of Actigraphy and
 Activity Analysis*. R package version 0.6.0,
